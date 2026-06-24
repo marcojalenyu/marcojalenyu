@@ -2,9 +2,8 @@
 
 I'm a recent **BS Computer Science Graduate from DLSU** who likes to build new things and learn new tech.
 
-- 💻 Just worked on a **basic X/Twitter clone**! Check it out [here](https://fleeds.web.app/).
-- 👨‍💻 Working on an internal **tenant management application** using **NextJS** and **Supabase**
-- 💡 Learning web development using **NextJS**
+- 💻 Just finished working on an internal **tenant management application** using **NextJS** and **Supabase**.
+- 💡 Looking to improve my skills in using the MERN tech stack.
 - 👀 Interested in **Software Engineering, Full Stack Development, UI/UX Design, and AI**
 - 🙇‍♂️ Sometimes struggling but always trying!
 
