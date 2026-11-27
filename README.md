@@ -1,13 +1,13 @@
 ## Hello, I'm Marco (Polo!) 👋
 
-I'm a recent **BS Computer Science Graduate from DLSU** who likes to build new things and learn new tech.
+### **AI Engineer | Software Engineer | Full-Stack Developer**
 
-- 💻 Just finished working on an internal **tenant management application** using **NextJS** and **Supabase**.
-- 💡 Looking to improve my skills in using the MERN tech stack.
-- 👀 Interested in **Software Engineering, Full Stack Development, UI/UX Design, and AI**
-- 🙇‍♂️ Sometimes struggling but always trying!
+I build AI-assisted and LLM-powered applications and solutions to improve processes and workflows:
+- 🔭 Currently building an **agentic conversation flows** to improve ordering processes. 
+- 💡 Looking to build more solutions with **Claude Code and Claude API**.
+- 👀 Interested in **Full-Stack Development, AI Engineering, and UI/UX**.
+- 🙇‍♂️ Working towards being a **Claude Certified Architect**.
 
-### 📩 If you want to reach out:
-
+### 📩 Reach me:
 - Email: **marcojalenyu@gmail.com**
-- Linkedin: **[Marco Yu](https://www.linkedin.com/in/marcojalenyu)**
+- Linkedin: **[Marco Jalen Yu](https://www.linkedin.com/in/marcojalenyu)**
